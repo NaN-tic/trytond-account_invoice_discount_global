@@ -35,3 +35,11 @@ msgstr "%"
 msgctxt "view:party.party:"
 msgid "Invoice Discount"
 msgstr "Descuento en factura"
+
+msgctxt "field:party.party.account,customer_invoice_discount:"
+msgid "Customer Invoice Discount"
+msgstr "Descuento en factura de cliente"
+
+msgctxt "field:party.party.account,supplier_invoice_discount:"
+msgid "Supplier Invoice Discount"
+msgstr "Descuento en factura de proveedor"
